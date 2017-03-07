@@ -12,4 +12,4 @@
 * collection framework
 * Threads/synchronization
 
-**Note:** This curriculum is a draft. It will be updated as and when need arises.
+**Note:** This curriculum is a draft. It will be updated as and when the need arise.
