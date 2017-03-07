@@ -1,4 +1,4 @@
-Following topics are planned to be covered in the course:
+###Following topics are planned to be covered in the course:
 
 * Programming - variables, looping, operators, if else, switch
 * Introduction: JDK, JRE, JVM, Java features, memory - Heap, Stack
@@ -12,4 +12,4 @@ Following topics are planned to be covered in the course:
 * collection framework
 * Threads/synchronization
 
-Note: This curriculum is a draft. It will be updated as and when need arises.
+**Note:** This curriculum is a draft. It will be updated as and when need arises.
