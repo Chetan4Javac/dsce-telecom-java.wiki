@@ -8,10 +8,10 @@
 * OOPS- encapsulation(data hiding), abstraction, inheritance and polymorphism
 * Wrapper classes, Abstract classes and interfaces
 * Exception handling(Run time stack mechanism, default exception handling and control flow in try..catch..finally blocks)
-* Serialization and synchronization(importance of threads)
-* Collection API(List, Set, Map and Utility classes(Collections and Arrays))
-* java lang package - Object class, String, Buffer and Builder
-* JDBC(Data base)
+* Serialization, Synchronization/Multi-Threading - throwable/Thread
+* Collection API(List, Set, Map and Utility classes(Collections and Arrays)). Comparator/comparable
+* java lang package - Object class - hashCode(), equals() and toString() methods. String, Buffer and Builder
+* JDBC(Data base) - How to add libraries/external jars.
 * JVM architecture - Class load system, memory(Method area, heap, stack) blocks
 
-**Note:** This curriculum is flexible and might be updated as per the students need. Whatever extra topics students wish to learn will be added.
+**Note:** This curriculum is flexible and will be updated as per the students need.
