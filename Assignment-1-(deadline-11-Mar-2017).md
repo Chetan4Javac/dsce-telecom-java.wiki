@@ -1,7 +1,7 @@
 ### The below programs should be completed by Saturday.
 
 1. Program to print “hello world” to the console
-1. Program to read name and print “hello <name>” to the console
+1. Program to read name and print “hello {name}” to the console
 1. Program to print prime numbers from 0 to 100
 1. program to print odd numbers from 0 to 100
 1. program to find GCD and LCM of given 2 numbers
