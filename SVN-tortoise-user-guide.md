@@ -12,7 +12,7 @@ For example, If **D1**, **D2** and **D3** are developers in a team **T1** develo
 
 D1 will have his own local copy of the source code in his system, D2 and D3 like wise will have their own local copy of the source code.
 
-# How to keep local copy in sync with repository source code?
+# How to sync local copy with the repository?
 
 ## check out
 Let's say Repository **R1** is set up. (No worries! This is configuration manager's head ache not of developers.)
@@ -30,3 +30,5 @@ Whatever change **D1** has committed above will be available in his machine and 
 
 ## add
 Developer **D1** has created new eclipse project **eclipse_project_1** and wants to push it to repository. **D1** has to perform **add**, otherwise it will not be available for **commit**
+
+If you are not able to understand clearly, Check this image and read the above once again.
