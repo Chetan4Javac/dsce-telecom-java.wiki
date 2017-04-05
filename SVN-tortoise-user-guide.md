@@ -32,4 +32,9 @@ Whatever change **D1** has committed above will be available in his machine and 
 ## add
 Developer **D1** has created new eclipse project **eclipse_project_1** and wants to push it to repository. **D1** has to perform **add**, otherwise it will not be available for **commit**
 
-TODO: If you are not able to understand clearly, Check below images and read the above once again.
+Note: If you are not able to understand clearly, Check below images and read the above once again.
+![SVN working cycle](https://github.com/Chetan4Javac/dsce-telecom-java/blob/master/documents/diagrams/SVN%20working%20cycle.jpg)
+
+![svn client flow](https://github.com/Chetan4Javac/dsce-telecom-java/blob/master/documents/diagrams/svn%20client.png)
+
+![](https://github.com/Chetan4Javac/dsce-telecom-java/blob/master/documents/diagrams/svn_workflow_topology.gif)
