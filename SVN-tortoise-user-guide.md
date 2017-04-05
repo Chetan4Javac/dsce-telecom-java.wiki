@@ -2,7 +2,8 @@
 
 ## Repository
 
-Repository is the master copy of the source code. Usually this will be on a HA(High Availability) server.
+Repository refers to a central place where project files(it can be a Java program, images, configuration files etc) are stored and maintained for distribution over a network.
+Repository is the master copy of the source code. Usually this will be on a HA(High Availability-24/7) server.
 
 ## Developer copy or local copy
 Developer copy refers to the copy of the source code available in the repository in his local system.
@@ -31,4 +32,4 @@ Whatever change **D1** has committed above will be available in his machine and 
 ## add
 Developer **D1** has created new eclipse project **eclipse_project_1** and wants to push it to repository. **D1** has to perform **add**, otherwise it will not be available for **commit**
 
-TODO: If you are not able to understand clearly, Check this image and read the above once again.
+TODO: If you are not able to understand clearly, Check below images and read the above once again.
