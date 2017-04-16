@@ -1,7 +1,9 @@
-###Following topics are planned to be covered in the course:
+### Course content:
 
 * Introduction to Java and JVM (JDK, JRE) - Platform Independence feature 
-* Fundamentals - Reserved words, data types, variables(Static, instance and local) and arrays. Flow control(If else, switch and loops), var-arg method
+
+* Fundamentals - Reserved words, data types, variables(Static, instance and local) and arrays. Flow control(If else, switch and loops), var-arg method **_DONE_**
+
 * Access modifiers - public, private, protected, default
 * Access specifiers -  abstract, static, final, transient, volatile and synchronize, Enum and packages
 * constructors and control flow(static and instance control flow), type casting
@@ -13,5 +15,3 @@
 * java lang package - Object class - hashCode(), equals() and toString() methods. String, Buffer and Builder
 * JDBC(Data base) - How to add libraries/external jars.
 * JVM architecture - Class load system, memory(Method area, heap, stack) blocks
-
-**Note:** This curriculum is flexible and will be updated as per the students need.
