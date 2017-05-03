@@ -1,6 +1,6 @@
 ### Course content:
 
-* Introduction to Java and JVM (JDK, JRE) - Platform Independence feature 
+* Introduction to Java and JVM (JDK, JRE) - Platform Independence feature **_DONE_**
 
 * Fundamentals - Reserved words, data types, variables(Static, instance and local) and arrays. Flow control(If else, switch and loops), var-arg method **_DONE_**
 
