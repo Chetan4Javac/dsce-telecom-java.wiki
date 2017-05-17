@@ -6,14 +6,17 @@
 
 * String, Buffer and Builder **_DONE_**
 * Access modifiers - public, private, protected, default. **_DONE_**
-* Access specifiers -  abstract, static, final, transient, volatile and synchronize, Enum and packages
+* Access specifiers -  abstract, static, final, transient, volatile and synchronize
+* Packages **_DONE_**
+* Enum
 * constructors.**_DONE_**  and control flow(static and instance control flow), type casting
 * OOPS- encapsulation(data hiding), abstraction, inheritance and polymorphism **_DONE_**
 * Abstract classes and interfaces **_DONE_**
-* Wrapper classes
-* Exception handling(Run time stack mechanism, default exception handling and control flow in try..catch..finally blocks) **In progress**
-* Serialization, Synchronization/Multi-Threading - throwable/Thread
-* Collection API(List, Set, Map and Utility classes(Collections and Arrays)). Comparator/comparable
-* java lang package - Object class - hashCode(), equals() and toString() methods.
+* Wrapper classes **_DONE_**
+* Exception handling(Run time stack mechanism, default exception handling and control flow in try..catch..finally blocks) **_DONE_**
+* Serialization **_DONE_**
+* Synchronization/Multi-Threading - throwable/Thread
+* Collection API(List, Set, Map and Utility classes(Collections and Arrays)). Comparator/comparable **_DONE_**
+* java lang package - Object class - hashCode(), equals() and toString() methods. **_DONE_**
 * JDBC(Data base) - How to add libraries/external jars.
-* JVM architecture - Class load system, memory(Method area, heap, stack) blocks
+* Memory allocation (Method area, heap, stack) blocks **_DONE_**
